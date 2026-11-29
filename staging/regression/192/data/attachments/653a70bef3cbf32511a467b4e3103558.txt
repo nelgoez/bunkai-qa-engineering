@@ -1,0 +1,2 @@
+---- API NOK: 422 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/1a46deb1-49bf-4616-b01f-7c3792f947ff/projects
+✅ [BK-297] createProjectNameTooShort - PASS (311ms)
