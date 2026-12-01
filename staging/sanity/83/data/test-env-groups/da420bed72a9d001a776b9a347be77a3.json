@@ -1,0 +1,1 @@
+{"id":"da420bed72a9d001a776b9a347be77a3","fullName":"integration/atc/atc-create-edit.test.ts:408:3","name":"BK-160: PATCH /atcs/{id} keeps slug, user_story_id and module_id immutable","status":"passed","testResultsByEnv":{"default":"8694e4c2bd4fa4cd2e2ae7f1bf12ecfd"}}
