@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "not_found",
+    "message": "One or more selected ATCs are not available in this workspace.",
+    "request_id": "fdfb2bb2-59b5-4376-a213-3df2fe186099"
+  }
+}
