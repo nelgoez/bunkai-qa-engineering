@@ -1,0 +1,4 @@
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/atcs
+✅ [BK-149] createAtcSuccessfully - PASS (263ms)
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/atcs/fcde6bf5-c3d8-4cf1-aa6f-96078c87dcd1
+✅ [BK-160] patchAtcImmutableFields - PASS (229ms)
