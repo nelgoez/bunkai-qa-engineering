@@ -1,0 +1,4 @@
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/atcs
+✅ [BK-149] createAtcSuccessfully - PASS (358ms)
+---- API OK: 200 - https://staging-upexbunkai.vercel.app/api/v1/atcs/27402a2a-8783-4618-b6a6-f3ded9c3230f
+✅ [BK-159] patchAtcIdenticalPayload - PASS (333ms)

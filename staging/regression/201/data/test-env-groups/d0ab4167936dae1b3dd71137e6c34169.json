@@ -1,0 +1,1 @@
+{"id":"d0ab4167936dae1b3dd71137e6c34169","fullName":"integration/workspace/workspace-project-crud.test.ts:122:3","name":"BK-8: POST /workspaces/{id}/projects rejects non-member → 403","status":"passed","testResultsByEnv":{"default":"b1e2bf161ef01e2fc105b0dd3d2858ea"}}
