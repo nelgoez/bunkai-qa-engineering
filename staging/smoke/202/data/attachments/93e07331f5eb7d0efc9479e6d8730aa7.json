@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "unauthorized",
+    "message": "Invalid token.",
+    "request_id": "9696670d-ed50-42ad-84e5-fd4e62e82465"
+  }
+}
