@@ -1,1 +1,0 @@
-{"id":"9ec37e594b5c6146baaaf8baf3f1cd6f","fullName":"integration/workspace/workspace-project-crud.test.ts:101:3","name":"BK-8: POST /workspaces/{id}/projects rejects name < 3 → 422","status":"passed","testResultsByEnv":{"default":"4a2b9cf0ab1632d771db2afcb46fc4a2"}}
