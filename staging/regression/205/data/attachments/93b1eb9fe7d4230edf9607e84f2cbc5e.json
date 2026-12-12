@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "unauthorized",
+    "message": "Invalid email or password.",
+    "request_id": "dac66b97-52f0-4ab7-97c4-db8c0de36261"
+  }
+}
