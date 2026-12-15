@@ -1,0 +1,4 @@
+---- API OK: 201 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/2e82010f-70b5-459c-bb61-3893fc0dc47e/projects
+✅ [BK-296] createProjectSuccessfully - PASS (215ms)
+---- API NOK: 409 - https://staging-upexbunkai.vercel.app/api/v1/workspaces/2e82010f-70b5-459c-bb61-3893fc0dc47e/projects
+✅ [BK-298] createProjectDuplicateName - PASS (354ms)
