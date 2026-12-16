@@ -1,0 +1,10 @@
+{
+  "error": {
+    "code": "not_found",
+    "message": "ATC, user story, or module not found.",
+    "details": {
+      "reason": "not_found"
+    },
+    "request_id": "bc25f4a9-77ef-405f-9a4e-6f267f5b3b2f"
+  }
+}
