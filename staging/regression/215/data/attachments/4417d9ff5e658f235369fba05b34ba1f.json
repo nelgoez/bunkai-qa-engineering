@@ -1,0 +1,15 @@
+{
+  "test": {
+    "id": "e1951d08-6d65-4678-af3d-bba894392c71",
+    "steps": [
+      {
+        "atc_id": "f23c8cd7-90eb-4605-87a8-44c2f6b799e0",
+        "position": 1
+      }
+    ],
+    "title": "Test idempotency 1797916316129",
+    "created_at": "2026-12-22T05:11:56.632438+00:00",
+    "created_by": "0cdfea29-cbf7-4762-b4aa-f6d152492f43",
+    "workspace_id": "dfdd3fb7-0724-4eb5-b970-1498e949beb9"
+  }
+}

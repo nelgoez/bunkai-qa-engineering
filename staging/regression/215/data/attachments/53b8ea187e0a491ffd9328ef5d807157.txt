@@ -1,0 +1,20 @@
+
+============================================================
+KATA Architecture - Global Teardown
+============================================================
+
+ATC Coverage:
+   2 unique ATC tracked (3 total executions)
+   ✅ Passed: 2 | ❌ Failed: 0 | ⏭️ Skipped: 0
+
+[SYNC] Syncing results to TMS...
+
+[SYNC] Syncing 2 test results to jira...
+   Provider: jira
+   Status: Failed
+   Message: Could not resolve owned Test issues
+
+============================================================
+[OK] Global teardown complete
+============================================================
+
