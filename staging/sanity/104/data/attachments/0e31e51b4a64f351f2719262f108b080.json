@@ -1,0 +1,19 @@
+{
+  "test": {
+    "id": "9d09f8b1-fca2-42bd-8a47-996b8f0135b1",
+    "steps": [
+      {
+        "atc_id": "b0379da0-1d29-4d0d-9557-c58e8110277c",
+        "position": 1
+      },
+      {
+        "atc_id": "b0379da0-1d29-4d0d-9557-c58e8110277c",
+        "position": 2
+      }
+    ],
+    "title": "Test duplicate ATC 1798024201805",
+    "created_at": "2026-12-23T11:10:02.457558+00:00",
+    "created_by": "0cdfea29-cbf7-4762-b4aa-f6d152492f43",
+    "workspace_id": "dfdd3fb7-0724-4eb5-b970-1498e949beb9"
+  }
+}
