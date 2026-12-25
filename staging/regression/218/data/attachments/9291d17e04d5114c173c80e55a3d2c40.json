@@ -1,0 +1,24 @@
+{
+  "user": {
+    "id": "0cdfea29-cbf7-4762-b4aa-f6d152492f43",
+    "email": "qa-headless@bunkai.io"
+  },
+  "session": {
+    "access_token": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImUzNTEyOTEwLTY0ZDEtNGY4OS04ZDk2LTI4NjA5NzQ2ZTQ1YyIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL2ZtYnBpa3pwa2FmcHRxeGltaHhuLnN1cGFiYXNlLmNvL2F1dGgvdjEiLCJzdWIiOiIwY2RmZWEyOS1jYmY3LTQ3NjItYjRhYS1mNmQxNTI0OTJmNDMiLCJhdWQiOiJhdXRoZW50aWNhdGVkIiwiZXhwIjoxNzk4MTc1NzQ1LCJpYXQiOjE3OTgxNzIxNDUsImVtYWlsIjoicWEtaGVhZGxlc3NAYnVua2FpLmlvIiwicGhvbmUiOiIiLCJhcHBfbWV0YWRhdGEiOnsicHJvdmlkZXIiOiJlbWFpbCIsInByb3ZpZGVycyI6WyJlbWFpbCJdfSwidXNlcl9tZXRhZGF0YSI6eyJlbWFpbF92ZXJpZmllZCI6dHJ1ZX0sInJvbGUiOiJhdXRoZW50aWNhdGVkIiwiYWFsIjoiYWFsMSIsImFtciI6W3sibWV0aG9kIjoicGFzc3dvcmQiLCJ0aW1lc3RhbXAiOjE3OTgxNzIxNDV9XSwic2Vzc2lvbl9pZCI6ImFiZGM5MDFjLWQwNDUtNDIwNy05NmI4LTM2Mjc3NTBhMTg1MiIsImlzX2Fub255bW91cyI6ZmFsc2V9.PqkUxgHb4vRsZ1jmI2MY_NdfqcG1Gj3YCbFyTt3cX2VS0TiCtbriPoNfdeeOnl_fr8WYVm0ICJbRwd_vLyCPKA",
+    "refresh_token": "53icpipis3rl",
+    "expires_at": 1798175745,
+    "token_type": "bearer"
+  },
+  "pat": {
+    "token": "bk_pat_gmqMzoQ3r2qY.KAiZ3RQIwNfvE7koBevdbjZFPeK9cWg",
+    "id": "056ab949-7bae-45cc-8be2-a36bd4a49a5b",
+    "name": "cli-signin",
+    "scopes": [
+      "atc:read",
+      "atc:write",
+      "run:execute"
+    ],
+    "expires_at": null
+  },
+  "warning": "Store the PAT token now — it cannot be retrieved later."
+}
