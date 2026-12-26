@@ -1,0 +1,39 @@
+{
+  "atc": {
+    "id": "3e44898f-4d2f-4d52-8a35-af793ce84e49",
+    "slug": "api-gen-module/atc-b78e9591",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "089823da-7359-41a8-8d05-62e0df4dcf6a",
+        "content": "Step 1",
+        "expected": null,
+        "position": 1,
+        "input_data": null
+      },
+      {
+        "id": "4730ad37-e3a9-4415-ab10-a71adaf44050",
+        "content": "Step 2",
+        "expected": null,
+        "position": 2,
+        "input_data": null
+      }
+    ],
+    "title": "ATC idempotency 1798282165321",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "37aa2ba9-47eb-4e45-ad2d-085c1ee36ef4",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-26T10:49:25.567535+00:00",
+    "project_id": "1a6fdae6-8b0c-47bb-b444-0e2563deab4b",
+    "updated_at": "2026-12-26T10:49:25.567535+00:00",
+    "archived_at": null,
+    "user_story_id": "0f4a6636-d845-4459-9262-ebae2657ca62",
+    "acceptance_criterion_ids": [
+      "96587255-b61d-4f8b-9cf7-a09f945c4bb1"
+    ]
+  }
+}
