@@ -1,0 +1,1 @@
+{"id":"84ac94682cb4bce8e4f461a172287a11","fullName":"integration/workspace/workspace-project-crud.test.ts:42:3","name":"BK-4: POST /workspaces rejects reserved slug → 422","status":"passed","testResultsByEnv":{"default":"df5958a184e17ba0a92603085d098c66"}}
