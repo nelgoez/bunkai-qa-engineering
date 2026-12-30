@@ -1,0 +1,39 @@
+{
+  "atc": {
+    "id": "10eaa651-7f5d-49f9-aba2-c8e6aeb67882",
+    "slug": "api-gen-module/atc-ec1352d5",
+    "tags": [],
+    "layer": "API",
+    "steps": [
+      {
+        "id": "589ecc1b-8934-4b6e-b066-834be1cdeb23",
+        "content": "Step 1",
+        "expected": null,
+        "position": 1,
+        "input_data": null
+      },
+      {
+        "id": "19129d77-6df1-4050-bbc9-ede44b7d775e",
+        "content": "Step 2",
+        "expected": null,
+        "position": 2,
+        "input_data": null
+      }
+    ],
+    "title": "ATC-3 for test 1798621962398",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "37aa2ba9-47eb-4e45-ad2d-085c1ee36ef4",
+    "technique": null,
+    "assertions": [],
+    "created_at": "2026-12-30T09:12:43.250766+00:00",
+    "project_id": "1a6fdae6-8b0c-47bb-b444-0e2563deab4b",
+    "updated_at": "2026-12-30T09:12:43.250766+00:00",
+    "archived_at": null,
+    "user_story_id": "0f4a6636-d845-4459-9262-ebae2657ca62",
+    "acceptance_criterion_ids": [
+      "96587255-b61d-4f8b-9cf7-a09f945c4bb1"
+    ]
+  }
+}
