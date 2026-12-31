@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "unauthorized",
+    "message": "Authentication required.",
+    "request_id": "1a997e16-9d0b-4e62-801c-0f08ae36456b"
+  }
+}
