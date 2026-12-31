@@ -1,0 +1,60 @@
+{
+  "atc": {
+    "id": "2fec9508-6b5c-4423-8331-07b0f508a17f",
+    "slug": "api-gen-module/atc-95d34ba2",
+    "tags": [
+      "smoke",
+      "login"
+    ],
+    "layer": "UI",
+    "steps": [
+      {
+        "id": "fbe30c74-a27d-4e0a-8c6c-f7af65b7f448",
+        "content": "Step 1",
+        "expected": null,
+        "position": 1,
+        "input_data": null
+      },
+      {
+        "id": "6f0c68e1-eee2-40c6-8228-212834be3b26",
+        "content": "Step 2",
+        "expected": null,
+        "position": 2,
+        "input_data": null
+      },
+      {
+        "id": "770b179f-3482-4577-ae1b-d641ae0586c1",
+        "content": "Step 3",
+        "expected": null,
+        "position": 3,
+        "input_data": null
+      }
+    ],
+    "title": "ATC cascade test 1798692266728",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "37aa2ba9-47eb-4e45-ad2d-085c1ee36ef4",
+    "technique": null,
+    "assertions": [
+      {
+        "id": "ff5bac39-edd7-4186-8224-b2b6332a7995",
+        "content": "Assertion 1",
+        "position": 1
+      },
+      {
+        "id": "9f885941-df62-4395-bb96-88930a172b66",
+        "content": "Assertion 2",
+        "position": 2
+      }
+    ],
+    "created_at": "2026-12-31T04:44:26.960495+00:00",
+    "project_id": "1a6fdae6-8b0c-47bb-b444-0e2563deab4b",
+    "updated_at": "2026-12-31T04:44:26.960495+00:00",
+    "archived_at": null,
+    "user_story_id": "0f4a6636-d845-4459-9262-ebae2657ca62",
+    "acceptance_criterion_ids": [
+      "96587255-b61d-4f8b-9cf7-a09f945c4bb1"
+    ]
+  }
+}

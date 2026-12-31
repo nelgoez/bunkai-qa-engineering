@@ -1,0 +1,10 @@
+{
+  "error": {
+    "code": "validation_failed",
+    "message": "Title must be 200 characters or fewer.",
+    "details": {
+      "reason": "title_too_long"
+    },
+    "request_id": "56c9c9ef-9ac2-48f0-bcf2-f965a4d8f9dc"
+  }
+}
