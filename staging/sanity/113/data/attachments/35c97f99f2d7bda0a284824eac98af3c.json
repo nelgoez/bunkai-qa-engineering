@@ -1,0 +1,23 @@
+{
+  "test": {
+    "id": "524704bd-570d-4728-9b2e-0786f9642db1",
+    "steps": [
+      {
+        "atc_id": "aed74dc1-99d5-41ad-9135-3c9346e6675c",
+        "position": 1
+      },
+      {
+        "atc_id": "05b5f037-2ab9-4205-b229-f4b9b5efc6dc",
+        "position": 2
+      },
+      {
+        "atc_id": "f9ff683d-0377-435f-a8e2-c7dca8893da3",
+        "position": 3
+      }
+    ],
+    "title": "Test from chain 1798805344428",
+    "created_at": "2027-01-01T12:09:05.315606+00:00",
+    "created_by": "0cdfea29-cbf7-4762-b4aa-f6d152492f43",
+    "workspace_id": "dfdd3fb7-0724-4eb5-b970-1498e949beb9"
+  }
+}
