@@ -1,0 +1,48 @@
+{
+  "atc": {
+    "id": "d91e5f83-61f0-46cf-96eb-86eeddcf6f30",
+    "slug": "api-gen-module/atc-ccb50627",
+    "tags": [
+      "smoke",
+      "login"
+    ],
+    "layer": "UI",
+    "steps": [
+      {
+        "id": "b12cefc3-bffd-49fa-8102-80dd1118566c",
+        "content": "Step 1",
+        "expected": null,
+        "position": 1,
+        "input_data": null
+      },
+      {
+        "id": "9eb6dbd1-b59b-4008-8028-6853e05a9a8d",
+        "content": "Step 2",
+        "expected": null,
+        "position": 2,
+        "input_data": null
+      }
+    ],
+    "title": "Valid steps 1798779556771",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "37aa2ba9-47eb-4e45-ad2d-085c1ee36ef4",
+    "technique": null,
+    "assertions": [
+      {
+        "id": "7a8d7d91-e24e-4d33-9a22-04898c28898c",
+        "content": "Response time < 2s",
+        "position": 1
+      }
+    ],
+    "created_at": "2027-01-01T04:59:16.930714+00:00",
+    "project_id": "1a6fdae6-8b0c-47bb-b444-0e2563deab4b",
+    "updated_at": "2027-01-01T04:59:16.930714+00:00",
+    "archived_at": null,
+    "user_story_id": "0f4a6636-d845-4459-9262-ebae2657ca62",
+    "acceptance_criterion_ids": [
+      "96587255-b61d-4f8b-9cf7-a09f945c4bb1"
+    ]
+  }
+}
