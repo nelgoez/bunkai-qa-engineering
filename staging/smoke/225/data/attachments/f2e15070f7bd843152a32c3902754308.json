@@ -1,0 +1,55 @@
+{
+  "atc": {
+    "id": "3a742d90-7907-40df-8354-35ca7f5f4ac3",
+    "slug": "api-gen-module/atc-bb973f4d",
+    "tags": [
+      "smoke",
+      "login"
+    ],
+    "layer": "UI",
+    "steps": [
+      {
+        "id": "1286e6d4-c324-4d23-98d0-856e45ae9ec7",
+        "content": "Navigate to login page",
+        "expected": null,
+        "position": 1,
+        "input_data": null
+      },
+      {
+        "id": "6da90850-949e-44a5-8b58-e3c0b0e0b697",
+        "content": "Enter email test@example.com",
+        "expected": null,
+        "position": 2,
+        "input_data": null
+      },
+      {
+        "id": "e85ee272-aa1c-4a43-8dd0-e2ad765dc79e",
+        "content": "Click submit",
+        "expected": null,
+        "position": 3,
+        "input_data": null
+      }
+    ],
+    "title": "Stale lock test 1798880319929",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "37aa2ba9-47eb-4e45-ad2d-085c1ee36ef4",
+    "technique": null,
+    "assertions": [
+      {
+        "id": "c17a7216-17ba-43c9-9dfe-b7ab5aa8ac66",
+        "content": "Response time < 2s",
+        "position": 1
+      }
+    ],
+    "created_at": "2027-01-02T08:58:40.147736+00:00",
+    "project_id": "1a6fdae6-8b0c-47bb-b444-0e2563deab4b",
+    "updated_at": "2027-01-02T08:58:40.147736+00:00",
+    "archived_at": null,
+    "user_story_id": "0f4a6636-d845-4459-9262-ebae2657ca62",
+    "acceptance_criterion_ids": [
+      "96587255-b61d-4f8b-9cf7-a09f945c4bb1"
+    ]
+  }
+}

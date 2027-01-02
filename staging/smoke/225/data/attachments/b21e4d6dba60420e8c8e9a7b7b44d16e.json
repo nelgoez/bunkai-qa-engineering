@@ -1,0 +1,58 @@
+{
+  "atc": {
+    "id": "eecd1fdf-2228-47db-bc97-64853b766b5a",
+    "slug": "api-gen-module/atc-fd2ba18a",
+    "tags": [
+      "smoke",
+      "login"
+    ],
+    "layer": "UI",
+    "steps": [
+      {
+        "id": "b19101b7-a5fe-4dd0-81cd-0ae374825485",
+        "content": "Navigate to login page",
+        "expected": null,
+        "position": 1,
+        "input_data": null
+      },
+      {
+        "id": "7dbd0618-6ec5-4d48-95ec-13a3a15f5cd7",
+        "content": "Enter email test@example.com",
+        "expected": null,
+        "position": 2,
+        "input_data": null
+      },
+      {
+        "id": "a2fadd1e-94c0-46f8-af2e-4cac92ef4f59",
+        "content": "Click submit",
+        "expected": null,
+        "position": 3,
+        "input_data": null
+      }
+    ],
+    "title": "Idempotent patch test 1798880322092",
+    "status": "unrun",
+    "version": 2,
+    "priority": null,
+    "module_id": "37aa2ba9-47eb-4e45-ad2d-085c1ee36ef4",
+    "technique": null,
+    "assertions": [
+      {
+        "id": "3696c129-bb26-4d0a-acd5-fac919792310",
+        "content": "Response time < 2s",
+        "position": 1
+      }
+    ],
+    "created_at": "2027-01-02T08:58:42.35148+00:00",
+    "project_id": "1a6fdae6-8b0c-47bb-b444-0e2563deab4b",
+    "updated_at": "2027-01-02T08:58:42.679008+00:00",
+    "archived_at": null,
+    "user_story_id": "0f4a6636-d845-4459-9262-ebae2657ca62",
+    "acceptance_criterion_ids": [
+      "96587255-b61d-4f8b-9cf7-a09f945c4bb1"
+    ]
+  },
+  "version": 2,
+  "affected_test_count": 0,
+  "affected_archived_test_count": 0
+}
