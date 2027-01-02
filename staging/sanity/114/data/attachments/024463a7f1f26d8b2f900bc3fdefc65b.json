@@ -1,0 +1,55 @@
+{
+  "atc": {
+    "id": "f3afc02b-4c66-4466-8631-be3822c3eb05",
+    "slug": "api-gen-module/atc-2943e600",
+    "tags": [
+      "smoke",
+      "login"
+    ],
+    "layer": "UI",
+    "steps": [
+      {
+        "id": "899471ee-543d-49e6-954e-3177eb49bdc2",
+        "content": "Navigate to login page",
+        "expected": null,
+        "position": 1,
+        "input_data": null
+      },
+      {
+        "id": "574c4dcd-9cb3-4d63-a605-28b22964ab6e",
+        "content": "Enter email test@example.com",
+        "expected": null,
+        "position": 2,
+        "input_data": null
+      },
+      {
+        "id": "7f2ca854-49ce-42ae-883c-682f6f4152bf",
+        "content": "Click submit",
+        "expected": null,
+        "position": 3,
+        "input_data": null
+      }
+    ],
+    "title": "404 test base 1798887949748",
+    "status": "unrun",
+    "version": 1,
+    "priority": null,
+    "module_id": "37aa2ba9-47eb-4e45-ad2d-085c1ee36ef4",
+    "technique": null,
+    "assertions": [
+      {
+        "id": "5d52bc4e-e366-4f2d-92a0-f2acef3ddcf3",
+        "content": "Response time < 2s",
+        "position": 1
+      }
+    ],
+    "created_at": "2027-01-02T11:05:50.006811+00:00",
+    "project_id": "1a6fdae6-8b0c-47bb-b444-0e2563deab4b",
+    "updated_at": "2027-01-02T11:05:50.006811+00:00",
+    "archived_at": null,
+    "user_story_id": "0f4a6636-d845-4459-9262-ebae2657ca62",
+    "acceptance_criterion_ids": [
+      "96587255-b61d-4f8b-9cf7-a09f945c4bb1"
+    ]
+  }
+}
